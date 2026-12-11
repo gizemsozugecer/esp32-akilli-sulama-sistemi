@@ -41,6 +41,9 @@ Gelecek Geliştirmeler
 - Otomatik sulama kontrolü
 - MQTT ile uzaktan veri izleme
 - Web tabanlı nem takip paneli
+
+
+
 ##wokwi Simülasyonu
 Projeyi çevrim içi incelemek ve çalıştırmak için:
 [Wokwi üzerinde simülasyonu aç]
