@@ -44,7 +44,8 @@ Gelecek Geliştirmeler
 
 
 
-##wokwi Simülasyonu
+## Wokwi Simülasyonu
+
 Projeyi çevrim içi incelemek ve çalıştırmak için:
 [Wokwi üzerinde simülasyonu aç]
 (https://wokwi.com/projects/483127872645071873)
