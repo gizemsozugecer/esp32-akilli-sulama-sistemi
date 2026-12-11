@@ -1,2 +1,43 @@
-# esp32-akilli-sulama-sistemi
-ESP32 ve analog toprak nem sensörü ile akıllı sulama sistemi simülasyonu 
+ESP32 ile Akıllı Sulama Sistemi 🌱
+
+Proje Hakkında
+
+Bu proje, ESP32 ve analog toprak nem sensörü kullanılarak toprak nem seviyesini ölçen ve sulama ihtiyacını belirleyen bir akıllı sulama sistemi simülasyonudur.
+
+Kullanılan Bileşenler
+
+- ESP32 geliştirme kartı
+- Analog toprak nem sensörü
+- Wokwi simülasyon ortamı
+
+Bağlantılar
+
+- Sensör VCC → ESP32 3V3
+- Sensör GND → ESP32 GND
+- Sensör SIG → ESP32 GPIO 34
+
+Çalışma Mantığı
+
+ESP32, analog sensörden gelen değeri okur ve nem yüzdesine dönüştürür.
+
+Nem seviyesi| Sistem durumu
+%30 altı| Sulama gerekli
+%30–%60| Nem normal
+%60 üzeri| Sulama durdurulmalı
+
+Test ve Simülasyon
+
+Proje Wokwi ortamında farklı sensör değerleriyle test edilmiştir. Nem yüzdesi ve sulama durumu Seri Monitör üzerinden gözlemlenmiştir.
+
+Geliştirme Ortamı
+
+- Arduino/C++
+- Wokwi
+- ESP32
+
+Gelecek Geliştirmeler
+
+- Röle modülü ve su pompası eklenmesi
+- Otomatik sulama kontrolü
+- MQTT ile uzaktan veri izleme
+- Web tabanlı nem takip paneli
