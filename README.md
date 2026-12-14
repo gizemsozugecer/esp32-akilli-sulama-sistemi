@@ -49,3 +49,7 @@ Gelecek Geliştirmeler
 Projeyi çevrim içi incelemek ve çalıştırmak için:
 [Wokwi üzerinde simülasyonu aç]
 (https://wokwi.com/projects/483127872645071873)
+
+## Röle Modülü ile Otomatik Sulama Kontrolü
+
+Bu projede ESP32, toprak nem sensöründen aldığı ölçüme göre röle modülünü kontrol eder. Nem %30'un altına düştüğünde röle aktif olur; %30-60 arasnda pasif kalır. %60'ın üzerinde sulama durdurulur.
