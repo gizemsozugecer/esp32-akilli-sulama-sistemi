@@ -53,3 +53,9 @@ Projeyi çevrim içi incelemek ve çalıştırmak için:
 ## Röle Modülü ile Otomatik Sulama Kontrolü
 
 Bu projede ESP32, toprak nem sensöründen aldığı ölçüme göre röle modülünü kontrol eder. Nem %30'un altına düştüğünde röle aktif olur; %30-60 arasnda pasif kalır. %60'ın üzerinde sulama durdurulur.
+
+## Röle Modülü Bağlantıları
+
+- Röle VCC -> ESP32 5V
+- Röle GND -> ESP32 GND
+- Röle IN -> ESP32 GPIO 26
